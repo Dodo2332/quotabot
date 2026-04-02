@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/edoardoguglielmini/Desktop/quotabot/modules /Users/edoardoguglielmini/Desktop/quotabot/db /Users/edoardoguglielmini/Desktop/quotabot/templates /Users/edoardoguglielmini/Desktop/quotabot/assets/logos /Users/edoardoguglielmini/Desktop/quotabot/assets/quotes)",
+      "Bash(touch /Users/edoardoguglielmini/Desktop/quotabot/modules/__init__.py /Users/edoardoguglielmini/Desktop/quotabot/db/__init__.py)"
+    ]
+  }
+}
